@@ -360,7 +360,7 @@ footer a {
   text-align: center;
   color: #c6c6c6;
   font-weight: bold;
-  font-size: small;
+  font-size: medium;
 }
 #links .link .image .no-image, #user .entry .image .no-image {
   float: left;
@@ -407,12 +407,12 @@ footer a {
 }
 #links .link .entry .title span {
   color: #757575;
-  font-size: x-small;
+  font-size: small;
   display: inline-block;
   padding-left: 13px;
 }
 #links .link .entry .title a {
-  font-size: 0.8rem;
+  font-size: 1.0rem;
   overflow-wrap: anywhere;
 }
 #links .link .entry .title a:hover {
@@ -432,7 +432,7 @@ footer a {
   float: left;
   width: 100%;
   color: #757575;
-  font-size: x-small;
+  font-size: small;
   margin-top: 2px;
 }
 #links .link .entry .meta a {
@@ -533,7 +533,7 @@ footer a {
 }
 /* COMMENTS */
 .comment {
-  font-size: 0.83rem;
+  font-size: 1.0rem;
   clear: left;
 }
 .comment summary {
